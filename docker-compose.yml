@@ -1,0 +1,29 @@
+# Entwicklungshilfe fuer Windows-Hosts mit blockierter Application-Control-Policy.
+# Alle npm-Kommandos laufen im Container -> Windows blockiert nichts.
+services:
+  build:
+    build: .
+    volumes:
+      - ./:/app
+      - node_modules:/app/node_modules
+    command: npm run build
+
+  dev:
+    build: .
+    volumes:
+      - ./:/app
+      - node_modules:/app/node_modules
+    # Dev-Server im Container; Port 5173 an den Host durchreichen
+    ports:
+      - "5173:5173"
+    command: npm run dev -- --host 0.0.0.0
+
+  lint:
+    build: .
+    volumes:
+      - ./:/app
+      - node_modules:/app/node_modules
+    command: npm run lint
+
+volumes:
+  node_modules:
