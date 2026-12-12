@@ -6,3 +6,4 @@ malerei | Malerei
 objekt-keramik | Objekt & Keramik
 fotografie | Fotografie
 digital-collage | Digital & Collage
+digital | Digital
