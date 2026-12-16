@@ -9,7 +9,7 @@
   --color-green-dark: #23472d;
   --color-orange: #e4a133;
   --color-orange-dark: #c7861e;
-  --color-bg: #faf9f5;
+  --color-bg: #e9dfb9;
   --color-surface: #f2f0e8;
   --color-ink: #141a15;
   --color-ink-muted: #525c54;
@@ -55,7 +55,7 @@ img { display: block; max-width: 100%; }
   position: sticky;
   top: 0;
   z-index: 40;
-  background: var(--color-bg);
+  background: var(--color-green);
   border-bottom: 1px solid var(--color-border);
 }
 
@@ -72,7 +72,7 @@ img { display: block; max-width: 100%; }
   font-weight: 800;
   font-size: 1.2rem;
   letter-spacing: -0.02em;
-  color: var(--color-green);
+  color: var(--color-bg);
   text-decoration: none;
 }
 
