@@ -4,12 +4,18 @@
  * - base MUSS auf '/REPO/' gesetzt sein, sonst 404 auf alle Assets.
  * - Mit eigener Domain (Custom Domain) base wieder auf '/' stellen.
  */
+import { fileURLToPath, URL } from 'node:url';
 import { defineConfig } from 'vite';
 import vue from '@vitejs/plugin-vue';
-import { fileURLToPath, URL } from 'node:url';
 
 export default defineConfig(({ command }) => ({
   plugins: [vue()],
+  // Alias '@' -> src/ (wie im Originalprojekt, damit '@/components/...' funktioniert)
+  resolve: {
+    alias: {
+      '@': fileURLToPath(new URL('./src', import.meta.url)),
+    },
+  },
   // Dev-Server läuft auf '/', Pages Build unter '/salatbarart/'
   base: command === 'build' ? '/salatbarart/' : '/',
   build: {
@@ -22,9 +28,4 @@ export default defineConfig(({ command }) => ({
     port: 5173,
     strictPort: true,
   },
-  resolve: {
-  alias: {
-    '@': fileURLToPath(new URL('./src', import.meta.url)),
-  },
-},
 }));

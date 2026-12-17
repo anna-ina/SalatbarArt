@@ -8,34 +8,47 @@ defineProps({
 </script>
 
 <template>
-  <section id="ueber-uns" class="collective-section">
+  <section id="kollektiv" class="collective-section">
     <div class="container">
-      <span class="section-kicker section-kicker--light">02 / ÜBER UNS</span>
-      <h2 class="collective-heading">Zwei Köpfe.<br>Viele Facetten.</h2>
-      <p class="collective-intro">
-        Beim SalatbarArt-Kollektiv arbeiten mehrere unabhängige Positionen zusammen —
-        geteilt ist die Haltung, Werk ernst zu nehmen und Form zu finden.
-      </p>
+      <span class="section-kicker section-kicker--light">01 / DAS KOLLEKTIV</span>
 
-      <ul class="collective-grid">
-        <li v-for="artist in artists" :key="artist.slug" class="collective-card">
-          <h3 class="collective-card__name">{{ artist.name }}</h3>
-          <p class="collective-card__role">{{ artist.role }}</p>
-          <p v-if="artist.bio" class="collective-card__bio">{{ artist.bio }}</p>
-          <p class="collective-card__meta">
-            <span v-if="artist.city">{{ artist.city }}</span>
-            <a
-              v-if="artist.instagram"
-              :href="`https://instagram.com/${artist.instagram.replace(/^@/, '')}`"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="collective-card__handle"
-            >
-              {{ artist.instagram }} ↗
-            </a>
-          </p>
+      <div class="collective-grid">
+        <h2 class="collective-heading">
+          Was ist<br>
+          <span class="collective-heading__accent">SalatbarArt?</span>
+        </h2>
+        <p class="collective-intro">
+          SalatbarArt ist ein Kollektiv aus zwei Illustrationskünstlern.
+          Wir arbeiten eigenständig und miteinander – verbunden durch die
+          Freude an Farbe, Form und neuen Ideen.
+        </p>
+      </div>
+
+      <ul class="collective-artists">
+        <li v-for="artist in artists" :key="artist.slug" class="collective-artist">
+          <span class="collective-artist__name">{{ artist.name }}</span>
+          <span class="collective-artist__role">{{ artist.role }}</span>
+          <a
+            v-if="artist.instagram"
+            :href="`https://instagram.com/${artist.instagram.replace(/^@/, '')}`"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="collective-artist__handle"
+          >
+            {{ artist.instagram }} ↗
+          </a>
         </li>
       </ul>
+    </div>
+
+    <!-- Welle: Uebergang Cremefarbe -> Gruen (Mockup-Form) -->
+    <div class="wave wave--to-green" aria-hidden="true">
+      <svg viewBox="0 0 1440 90" preserveAspectRatio="none" focusable="false">
+        <path
+          d="M0,60 C240,20 480,80 720,50 C960,20 1200,70 1440,40 L1440,90 L0,90 Z"
+          fill="#f6f6ef"
+        />
+      </svg>
     </div>
   </section>
 </template>

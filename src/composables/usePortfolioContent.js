@@ -8,7 +8,7 @@
  * Keine Verschachtelung, keine Listen, keine Multi-Line-Blöcke.
  */
 
-import { computed, ref } from 'vue';
+import { ref } from 'vue';
 
 /**
  * Parst den Inhalt einer Markdown-Datei in Front-Matter-Daten + Body-Text.

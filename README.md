@@ -20,7 +20,11 @@ npm run build     # Produktions-Build nach dist/
 - **Werk anlegen/ändern:** `content/artworks/<slug>.md` (Vorlage: bestehende Datei kopieren)
 - **Künstler:in:** `content/artists/<slug>.md`
 - **Kategorien:** `content/categories.md` (`slug | Name` pro Zeile)
-- **Bilder:** `public/uploads/artworks/` (Dateiname muss zum `image:`-Feld passen)
+- **Bilder:** `public/uploads/artworks/` — beliebige Web-Formate: `.jpg`, `.jpeg`, `.png`, `.webp`, `.gif`, `.svg`.
+  Das `image:`-Feld in der `.md`-Datei muss nur exakt zum Dateinamen passen
+  (z. B. `image: /uploads/artworks/mein-werk.png`). Keine Konvertierung nötig —
+  der Browser zeigt alle genannten Formate nativ an.
+  Tipp: `.webp` ist am kleinsten bei gleicher Qualität; `.png` für Transparent-Hintergründe.
 
 Jeder Push auf `main` deployed automatisch über GitHub Actions.
 
