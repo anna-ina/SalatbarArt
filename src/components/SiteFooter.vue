@@ -20,7 +20,7 @@
           <div>
             <h2 class="footer-heading">
               Lass uns etwas<br>
-              Frisches machen
+               <span class="collective-heading__accent">Frisches</span> machen
             </h2>
             <p class="footer-text">
               Du hast eine Idee oder ein Projekt? Wir freuen uns, von dir zu hören.
