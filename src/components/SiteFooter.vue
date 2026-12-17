@@ -1,45 +1,49 @@
 <template>
   <footer id="kontakt" class="site-footer">
-    <!-- Welle: Uebergang Cremefarbe -> Gruen (oben, Mockup-Form) -->
-    <div class="wave wave--to-green wave--flip" aria-hidden="true">
+    <!-- Wrapper: Hintergrund ist die Cremefarbe der Seite ->
+         die obere Welle wird dadurch durchsichtig (Creme sichtbar). -->
+    <div class="wave" aria-hidden="true">
       <svg viewBox="0 0 1440 90" preserveAspectRatio="none" focusable="false">
         <path
-          d="M0,60 C240,20 480,80 720,50 C960,20 1200,70 1440,40 L1440,90 L0,90 Z"
-          fill="#f6f6ef"
+          d="M0,55 C240,25 480,75 720,45 C960,15 1200,70 1440,40 L1440,90 L0,90 Z"
+          fill="var(--color-green)"
         />
       </svg>
     </div>
 
-    <div class="container footer-inner">
-      <span class="section-kicker section-kicker--light">04 / KONTAKT</span>
+    <!-- Gruener Kontakt-Block (eigene Hintergrundflaeche) -->
+    <div class="footer-block">
+      <div class="container footer-inner">
+        <span class="section-kicker section-kicker--light">04 / KONTAKT</span>
 
-      <div class="footer-grid">
-        <div>
-          <h2 class="footer-heading">
-            Lass uns etwas<br>
-            Frisches machen
-          </h2>
-          <p class="footer-text">
-            Du hast eine Idee oder ein Projekt? Wir freuen uns, von dir zu hören.
-          </p>
-        </div>
+        <div class="footer-grid">
+          <div>
+            <h2 class="footer-heading">
+              Lass uns etwas<br>
+              Frisches machen
+            </h2>
+            <p class="footer-text">
+              Du hast eine Idee oder ein Projekt? Wir freuen uns, von dir zu hören.
+            </p>
+          </div>
 
-        <div class="footer-right">
-          <a href="mailto:hallo@salatbar.art" class="footer-cta">
-            Sag Hallo <span aria-hidden="true">↗</span>
-          </a>
+          <div class="footer-right">
+            <a href="mailto:hallo@salatbar.art" class="footer-cta">
+              Sag Hallo <span aria-hidden="true">↗</span>
+            </a>
+          </div>
         </div>
       </div>
-    </div>
 
-    <!-- Welle: Uebergang Gruen -> Cremefarbe (unten, Mockup-Form) -->
-    <div class="wave wave--from-green" aria-hidden="true">
-      <svg viewBox="0 0 1440 90" preserveAspectRatio="none" focusable="false">
-        <path
-          d="M0,40 C240,70 480,20 720,50 C960,80 1200,30 1440,60 L1440,0 L0,0 Z"
-          fill="#336540"
-        />
-      </svg>
+      <!-- Welle: Uebergang Gruen -> Cremefarbe (Creme fuellt von unten) -->
+      <div class="wave" aria-hidden="true">
+       <svg viewBox="0 0 1440 90" preserveAspectRatio="none" focusable="false">
+          <path
+            d="M0,35 C240,65 480,15 720,45 C960,75 1200,25 1440,55 L1440,90 L0,90 Z"
+            fill="var(--color-bg)"
+          />
+        </svg>
+      </div>
     </div>
 
     <div class="container footer-bottom">

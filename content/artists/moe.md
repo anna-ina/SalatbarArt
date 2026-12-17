@@ -1,7 +1,7 @@
 ---
-name: Jonas Lindner
+name: Moe
 role: Malerei & Mixed Media
-instagram: '@jonaslindner.art'
-city: Berlin
+instagram: '@zweitanas'
+city: Würzbrug
 ---
 Arbeitet großformatig mit Rohleinen, Acryl-Impasto und erdigen Kontrasten. Fokus auf Bewegung, Licht und organische Reduktion.

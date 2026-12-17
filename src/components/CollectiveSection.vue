@@ -45,8 +45,8 @@ defineProps({
     <div class="wave wave--to-green" aria-hidden="true">
       <svg viewBox="0 0 1440 90" preserveAspectRatio="none" focusable="false">
         <path
-          d="M0,60 C240,20 480,80 720,50 C960,20 1200,70 1440,40 L1440,90 L0,90 Z"
-          fill="#f6f6ef"
+          d="M0,35 C240,65 480,15 720,45 C960,75 1200,25 1440,55 L1440,90 L0,90 Z"
+          fill="var(--color-bg)"
         />
       </svg>
     </div>
