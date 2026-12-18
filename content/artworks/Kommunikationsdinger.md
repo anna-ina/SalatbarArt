@@ -5,7 +5,7 @@ category: digital
 medium: Pendisplay und Clip Studio Paint & Clip Studio Paint 2
 dimensions: kp
 year: 2026
-image: /uploads/artworks/salatbar/Kommunikationsdinger.jpg
+image: /uploads/artworks/Kommunikationsdinger.jpg
 order: 40
 ---
 Idee, Skizze, Lineart & Farbe: Ananas, Moe.

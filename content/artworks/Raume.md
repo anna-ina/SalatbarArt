@@ -5,7 +5,7 @@ category: digital
 medium: Pendisplay und Clip Studio Paint & Clip Studio Paint 2
 dimensions: kp
 year: 2026
-image: /uploads/artworks/salatbar/Raume.jpg
+image: /uploads/artworks/Raume.jpg
 order: 40
 ---
 Idee, Skizze & Farbe: Ananas, Lineart: Moe.

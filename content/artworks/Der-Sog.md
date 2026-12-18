@@ -5,7 +5,7 @@ category: digital
 medium: Clip Studio Paint 2
 dimensions: kp
 year: 2026
-image: /uploads/artworks/salatbar/Manner.jpg
+image: /uploads/artworks/Manner.png
 order: 40
 ---
 
