@@ -39,12 +39,13 @@ const artistProfiles = computed(() =>
       </p>
 
       <!-- 02 / 03 / KUESTLERPROFIL: je Kuenstler ein Karussell (max. 5 Bilder) -->
-      <ArtistProfile
+   <ArtistProfile
         v-for="(profile, index) in artistProfiles"
         :key="profile.artist.slug"
         :artist="profile.artist"
         :images="profile.images"
         :index="index"
+        :image-first="index % 2 === 1"
       />
     </main>
 

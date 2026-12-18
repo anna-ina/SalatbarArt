@@ -1,5 +1,5 @@
 <script setup>
-import { computed, onMounted, onUnmounted, ref } from 'vue';
+import { computed, onMounted, onUnmounted, ref, watch } from 'vue';
 
 const props = defineProps({
   artist: {
@@ -11,6 +11,10 @@ const props = defineProps({
     type: Array,
     default: () => [],
   },
+    imageFirst: {
+    type: Boolean,
+    default: false,
+  },
   // 0-basiert: 0 -> "02 / KUESTLERPROFIL", 1 -> "03 / ..."
   index: {
     type: Number,
@@ -18,9 +22,20 @@ const props = defineProps({
   },
 });
 
+// Seitenverhaeltnis des aktuellen Bildes (fuer die Karussell-Groesse)
+const imageRatio = ref(4 / 3);
+
+function onImageLoad(event) {
+  const { naturalWidth, naturalHeight } = event.target;
+  if (naturalWidth > 0 && naturalHeight > 0) {
+    imageRatio.value = naturalWidth / naturalHeight;
+  }
+}
+
 const activeImageIndex = ref(0);
 
 const hasMultiple = computed(() => props.images.length > 1);
+const isTransitioning = ref(false);
 
 function showPrev() {
   if (activeImageIndex.value > 0) {
@@ -50,6 +65,12 @@ onMounted(() => {
 onUnmounted(() => {
   window.removeEventListener('keydown', handleKeydown);
 });
+
+watch(activeImageIndex, () => {
+  window.setTimeout(() => {
+    isTransitioning.value = false;
+  }, 220);
+  });
 </script>
 
 <template>
@@ -81,6 +102,7 @@ onUnmounted(() => {
             <img
               :src="images[activeImageIndex].imagePath"
               :alt="`${images[activeImageIndex].title} — ${artist.name}`"
+              :style="{ aspectRatio: imageRatio }" @load="onImageLoad"
               class="carousel-img"
             >
 
@@ -104,6 +126,9 @@ onUnmounted(() => {
             >
               →
             </button>
+            <Transition name="carousel-fade">
+              <div v-if="isTransitioning" class="carousel-cover" aria-hidden="true" />
+            </Transition>
           </div>
 
           <div v-if="hasMultiple" class="carousel-dots" role="tablist" aria-label="Bildauswahl">

@@ -100,7 +100,9 @@ export function usePortfolioContent() {
             artworkCount: 0, // wird unten aus den Werken gezählt (wie das alte SQL COUNT)
           };
         })
-        .sort((a, b) => a.name.localeCompare(b.name, 'de'));
+        const ARTIST_ORDER = ['Salatbar Art', 'Ananas', 'Moe'];
+        artists.value = artists.value
+          .sort((a, b) => ARTIST_ORDER.indexOf(a.name) - ARTIST_ORDER.indexOf(b.name));
 
       // Schritt 4: Werke parsen, Referenzen auflösen (artist/category per Slug),
       // Pflichtfelder prüfen und nach 'order' sortieren.
