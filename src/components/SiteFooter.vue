@@ -51,8 +51,8 @@
       <span class="footer-bottom__claim">Zwei Köpfe. Jede Menge Kunst.</span>
       <span class="footer-bottom__legal">
         © {{ new Date().getFullYear() }}
-        <a href="#">Impressum</a>
-        <a href="#">Datenschutz</a>
+        <a href="#/impressum">Impressum</a>
+        <a href="#/datenschutz">Datenschutz</a>
       </span>
     </div>
   </footer>

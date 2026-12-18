@@ -5,13 +5,18 @@ import CollectiveSection from '@/components/CollectiveSection.vue';
 import ArtistProfile from '@/components/ArtistProfile.vue';
 import SiteFooter from '@/components/SiteFooter.vue';
 import WaveTransition from '@/components/WaveTransition.vue';
+import LegalPage from '@/components/LegalPage.vue';
 import { usePortfolioContent } from '@/composables/usePortfolioContent';
 import { useScrollReveal } from '@/composables/useScrollReveal';
+import { useHashRoute } from '@/composables/useHashRoute';
 
 // Statische Content-Quelle (Markdown aus /content/), ersetzt das fruehere PHP-API-Composable.
 const { artworks, artists, error: contentError } = usePortfolioContent();
 
 useScrollReveal();
+
+// Mini-Hash-Router: '#/impressum' und '#/datenschutz' zeigen die Rechtstexte.
+const { route } = useHashRoute();
 
 // Pro Kuenstler-Profil: bis zu 5 Bilder des Kuenstlers (Mockup: 02/03 Kuenstlerprofil).
 const MAX_CAROUSEL_IMAGES = 5;
@@ -31,6 +36,10 @@ const artistProfiles = computed(() =>
     <NavBar />
 
     <main>
+      <!-- Rechtstexte: bei #/impressum oder #/datenschutz statt der Startseite -->
+      <LegalPage v-if="route === 'impressum' || route === 'datenschutz'" :page="route" />
+
+      <template v-else>
       <!-- 01 / DAS KOLLEKTIV -->
       <CollectiveSection :artists="artists" />
 
@@ -55,6 +64,7 @@ const artistProfiles = computed(() =>
           :image-first="index % 2 === 1"
           :dark="index % 2 === 1"
         />
+      </template>
       </template>
     </main>
 
