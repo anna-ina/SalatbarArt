@@ -177,7 +177,7 @@ img { display: block; max-width: 100%; }
 
 .profile-grid {
   display: grid;
-  grid-template-columns: 1fr 1.2fr;
+  grid-template-columns: 1fr 1.6fr;
   gap: 2.5rem;
   align-items: start;
 }
@@ -231,7 +231,7 @@ img { display: block; max-width: 100%; }
 
 .carousel-img {
   width: 100%;
-  max-height: 80vh;
+  max-height: 85vh;
   object-fit: contain;
   border-radius: 6px;
   background: var(--color-bg);
@@ -251,6 +251,7 @@ img { display: block; max-width: 100%; }
   border-radius: 50%;
   font-size: 1rem;
   transition: background-color .15s ease;
+  z-index: 2
 }
 
 .carousel-arrow:hover { background: #ffffff; }

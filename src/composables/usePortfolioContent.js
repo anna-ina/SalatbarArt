@@ -100,7 +100,7 @@ export function usePortfolioContent() {
             artworkCount: 0, // wird unten aus den Werken gezählt (wie das alte SQL COUNT)
           };
         })
-        const ARTIST_ORDER = ['Salatbar Art', 'Ananas', 'Moe'];
+        const ARTIST_ORDER = ['Salatbar Art', 'Moe', 'Ananas'];
         artists.value = artists.value
           .sort((a, b) => ARTIST_ORDER.indexOf(a.name) - ARTIST_ORDER.indexOf(b.name));
 
