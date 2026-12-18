@@ -4,6 +4,7 @@ import NavBar from '@/components/NavBar.vue';
 import CollectiveSection from '@/components/CollectiveSection.vue';
 import ArtistProfile from '@/components/ArtistProfile.vue';
 import SiteFooter from '@/components/SiteFooter.vue';
+import WaveTransition from '@/components/WaveTransition.vue';
 import { usePortfolioContent } from '@/composables/usePortfolioContent';
 import { useScrollReveal } from '@/composables/useScrollReveal';
 
@@ -33,20 +34,28 @@ const artistProfiles = computed(() =>
       <!-- 01 / DAS KOLLEKTIV -->
       <CollectiveSection :artists="artists" />
 
+      <!-- Welle: Gruen (Kollektiv) -> Creme (erstes Profil, dunkel) -->
+      <WaveTransition from="#336540" to="#e9dfb9" />
+
       <!-- Content-Fehler sichtbar machen statt still zu scheitern -->
       <p v-if="contentError" class="content-error" role="alert">
         Inhalt konnte nicht geladen werden: {{ contentError }}
       </p>
 
-      <!-- 02 / 03 / KUESTLERPROFIL: je Kuenstler ein Karussell (max. 5 Bilder) -->
-   <ArtistProfile
-        v-for="(profile, index) in artistProfiles"
-        :key="profile.artist.slug"
-        :artist="profile.artist"
-        :images="profile.images"
-        :index="index"
-        :image-first="index % 2 === 1"
-      />
+      <template v-for="(profile, index) in artistProfiles" :key="profile.artist.slug">
+        <WaveTransition
+          :from="(index - 1) % 2 === 1 ? '#336540' : '#e9dfb9'"
+          :to="index % 2 === 1 ? '#336540' : '#e9dfb9'"
+        />
+
+        <ArtistProfile
+          :artist="profile.artist"
+          :images="profile.images"
+          :index="index"
+          :image-first="index % 2 === 1"
+          :dark="index % 2 === 1"
+        />
+      </template>
     </main>
 
     <!-- 04 / KONTAKT (gruener Block mit Wellen oben/unten) -->

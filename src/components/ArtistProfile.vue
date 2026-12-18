@@ -6,6 +6,10 @@ const props = defineProps({
     type: Object,
     required: true,
   },
+  dark: {
+    type: Boolean,
+    default: false,
+  },
   // Maximal 5 Bilder pro Kuenstler (aus App.vue vorbereitet)
   images: {
     type: Array,
@@ -74,7 +78,7 @@ watch(activeImageIndex, () => {
 </script>
 
 <template>
-  <section class="profile-section">
+  <section class="profile-section" :class="{ 'profile-section--dark': dark }">
     <div class="container">
       <span class="section-kicker">{{ String(index + 2).padStart(2, '0') }} / KÜNSTLERPROFIL</span>
 

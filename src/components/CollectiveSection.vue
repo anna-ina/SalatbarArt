@@ -40,15 +40,5 @@ defineProps({
         </li>
       </ul>
     </div>
-
-    <!-- Welle: Uebergang Cremefarbe -> Gruen (Mockup-Form) -->
-    <div class="wave wave--to-green" aria-hidden="true">
-      <svg viewBox="0 0 1440 90" preserveAspectRatio="none" focusable="false">
-        <path
-          d="M0,35 C240,65 480,15 720,45 C960,75 1200,25 1440,55 L1440,90 L0,90 Z"
-          fill="var(--color-bg)"
-        />
-      </svg>
-    </div>
   </section>
 </template>
