@@ -2,12 +2,12 @@ export const IMPRESSUM = {
   title: 'Impressum',
   blocks: [
     {
-      heading: 'Angaben gemaess § 5 TMG',
+      heading: 'Angaben gemäß § 5 TMG',
       lines: [
         'SalatbarArt — Illustrations- und Kunstkollektiv',
         'Inhaber:innen: Moe Schole',
         'Hermann-Plater-Straße 4',
-        '5947 Unna',
+        '59423 Unna',
         'Deutschland',
       ],
     },
@@ -15,25 +15,30 @@ export const IMPRESSUM = {
       heading: 'Kontakt',
       lines: [
         'E-Mail: [DEINE-EMAIL@BEISPIEL.DE]',
-        'Tel.: 4917653213779',
+        'Tel.: 49 176 53213779',
       ],
     },
     {
       heading: 'Umsatzsteuerbefreit (Kleinunternehmerregelung)',
-      lines: ['Zuständige Aufsichtsbehörde für das Angebot audiovisueller Medindienste:',
-              'Landesanstalt für Medien NRW, Zollhof 2, 40221 Düsseldorf, Deutschland',
-              'Wir sind zur Teilnahme an einem Streitbeilegungsverfahren vor einer Vebraucherschlichtungsstelle werder verpflichtet noch bereit',
-              'Stand: 11.12.2026, 00:46:48',
-            ],
+      lines: [
+        'Zuständige Aufsichtsbehörde für das Angebot audiovisueller Mediendienste:',
+        'Landesanstalt für Medien NRW, Zollhof 2, 40221 Düsseldorf, Deutschland',
+        'Wir sind weder verpflichtet noch bereit, zur Teilnahme an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle.',
+        'Stand: 11.12.2026, 00:46:48',
+      ],
     },
     {
       heading: ' ',
-      lines: ['Dieses Impressum gilt ebenfalls für die Socialmedia Kanäle bluesky, Instagram Youtube, Ticktock, Twitch, sowie Kofi.']
+      lines: [
+        'Dieses Impressum gilt ebenfalls für die Social-Media-Kanäle Bluesky, Instagram, YouTube, TikTok, Twitch sowie Ko-fi.',
+      ],
     },
     {
-      heading: 'Alternative Steitbeteilegung gemäß § 36 VSBG',
-      lines: ['Zur Teilnahme an einem Streitbeilegungsverfahren vor einer Verbaucherschlicktungsstelle sind wir nicht verpflichtet und nicht bereit.']
-    }
+      heading: 'Alternative Streitbeilegung gemäß § 36 VSBG',
+      lines: [
+        'Zur Teilnahme an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle sind wir nicht verpflichtet und nicht bereit.',
+      ],
+    },
   ],
 };
 
@@ -49,22 +54,22 @@ export const DATENSCHUTZ = {
     {
       heading: '2. Hosting (GitHub Pages)',
       lines: [
-        'Die Seite wird ueber GitHub Pages gehostet. Beim Aufruf erfasst GitHub technisch bedingt Logdaten (IP-Adresse, Zeitpunkt, abgerufene Dateien) in Server-Logfiles.',
+        'Die Seite wird über GitHub Pages gehostet. Beim Aufruf erfasst GitHub technisch bedingt Logdaten (IP-Adresse, Zeitpunkt, abgerufene Dateien) in Server-Logfiles.',
         'Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (technisch notwendiges Hosting).',
       ],
     },
     {
       heading: '3. Schriften (Google Fonts)',
       lines: [
-        'Diese Seite laedt die Schriften Syne, Inter und JetBrains Mono von Google Fonts (fonts.googleapis.com / fonts.gstatic.com). Dabei wird deine IP-Adresse an Google uebertragen.',
+        'Diese Seite lädt die Schriften Syne, Inter und JetBrains Mono von Google Fonts (fonts.googleapis.com / fonts.gstatic.com). Dabei wird deine IP-Adresse an Google übertragen.',
         'Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (einheitliche Darstellung).',
       ],
     },
     {
       heading: '4. Deine Rechte',
       lines: [
-        'Du hast das Recht auf Auskunft, Berichtigung, Loeschung, Einschraenkung der Verarbeitung, Datenuebertragbarkeit und Widerspruch.',
-        'Eine Beschwerde bei einer Aufsichtsbehoeerde ist ebenfalls möglich.',
+        'Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch.',
+        'Eine Beschwerde bei einer Aufsichtsbehörde ist ebenfalls möglich.',
       ],
     },
     {

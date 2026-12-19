@@ -16,9 +16,9 @@ defineProps({
           <span class="collective-heading__accent">SalatbarArt?</span>
         </h2>
         <p class="collective-intro">
-        Getroffen haben wir uns in unserer Zeit an der Ruhrakademie.
-        Schnell angefreundet und gemerkt, dass unsere Style so gar nicht zusammen passen haben wir es uns zur Aufgabe gemacht, einen Weg zu finden.
-        Und diesen Weg gehen wir gemeinsam als SalatbarArt!
+          Wir haben uns in unserer Zeit an der Ruhrakademie getroffen.
+          Schnell angefreundet und gemerkt, dass unser Style so gar nicht zusammenpasst — also haben wir uns zur Aufgabe gemacht, einen Weg zu finden.
+          Und diesen Weg gehen wir gemeinsam als SalatbarArt!
         </p>
       </div>
 
