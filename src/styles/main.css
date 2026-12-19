@@ -21,6 +21,12 @@
   --font-mono: 'JetBrains Mono', ui-monospace, monospace;
   --radius-pill: 999px;
   --container: 76rem;
+
+  /* Font-Groessen — nur 4 Stufen, jede nur hier deklariert */
+  --fs-xs: 1rem;   /* Meta: Kicker, Role, Handle, Legal, Mobile-Tag */
+  --fs-sm: 1.2rem;   /* Nav, Caption, Kuenstler-Zeile, Zurueck-Link */
+  --fs-md: 1.5rem;   /* Fliesstext: Intro, Bio, Footer-Text, Legal-Zeilen */
+  --fs-lg: 1rem;    /* Brand, Body-Basis, CTA, Pfeil */
 }
 
 /* 2. Basis / Reset */
@@ -30,7 +36,7 @@ html { scroll-behavior: smooth; }
 body {
   margin: 0;
   font-family: var(--font-sans);
-  font-size: 1rem;
+  font-size: var(--fs-lg);
   line-height: 1.6;
   color: var(--color-ink);
   background: var(--color-bg);
@@ -70,7 +76,7 @@ img { display: block; max-width: 100%; }
 .footer-text {
   max-width: 26rem;
   margin: 0;
-  font-size: 0.95rem;
+  font-size: var(--fs-md);
 }
 
 /* Alle Mono-Meta-Elemente (Kicker, Mobile-Tag, Legal-Zeile) */
@@ -116,7 +122,7 @@ img { display: block; max-width: 100%; }
 .brand {
   font-family: var(--font-display);
   font-weight: 800;
-  font-size: 1.2rem;
+  font-size: var(--fs-lg);
   letter-spacing: -0.02em;
   color: var(--color-bg);
   text-decoration: none;
@@ -124,7 +130,7 @@ img { display: block; max-width: 100%; }
 
 .navbar__mobile-tag {
   display: none;
-  font-size: 0.62rem;
+  font-size: var(--fs-xs);
   letter-spacing: 0.14em;
   color: var(--color-bg);
 }
@@ -132,7 +138,7 @@ img { display: block; max-width: 100%; }
 .navbar__nav { display: flex; align-items: center; gap: 1.6rem; }
 
 .nav-link {
-  font-size: 0.85rem;
+  font-size: var(--fs-sm);
   font-weight: 500;
   color: var(--color-orange);
   text-decoration: none;
@@ -152,7 +158,7 @@ img { display: block; max-width: 100%; }
 
 .section-kicker {
   display: block;
-  font-size: 0.66rem;
+  font-size: var(--fs-xs);
   letter-spacing: 0.16em;
   color: var(--color-ink-muted);
   margin-bottom: 1.4rem;
@@ -181,10 +187,10 @@ img { display: block; max-width: 100%; }
   gap: 1.2rem 2.5rem;
 }
 
-.collective-artist { display: flex; align-items: baseline; gap: 0.6rem; font-size: 0.85rem; }
+.collective-artist { display: flex; align-items: baseline; gap: 0.6rem; font-size: var(--fs-sm); }
 .collective-artist__name { font-weight: 600; }
-.collective-artist__role { color: rgba(250, 249, 245, 0.6); font-size: 0.78rem; }
-.collective-artist__handle { color: var(--color-orange); text-decoration: none; font-size: 0.78rem; }
+.collective-artist__role { color: rgba(250, 249, 245, 0.6); font-size: var(--fs-xs); }
+.collective-artist__handle { color: var(--color-orange); text-decoration: none; font-size: var(--fs-xs); }
 .collective-artist__handle:hover { text-decoration: underline; }
 
 /* 6. Kuenstlerprofil + Karussell — abwechselnd dunkel (gruen) und hell (creme) */
@@ -233,14 +239,14 @@ img { display: block; max-width: 100%; }
 .profile-meta {
   display: flex;
   gap: 1rem;
-  font-size: 0.82rem;
+  font-size: var(--fs-xs);
   color: var(--color-ink-muted);
 }
 
 .profile-handle { color: var(--color-green); text-decoration: none; }
 .profile-handle:hover { text-decoration: underline; }
 
-.profile-empty { color: var(--color-ink-muted); font-size: 0.9rem; }
+.profile-empty { color: var(--color-ink-muted); font-size: var(--fs-sm); }
 
 .profile-carousel { min-width: 0; }
 
@@ -279,7 +285,7 @@ img { display: block; max-width: 100%; }
   color: var(--color-ink);
   width: 2.4rem;
   height: 2.4rem;
-  font-size: 1rem;
+  font-size: var(--fs-lg);
   z-index: 2; /* ueber dem Deckel beim Uebergang */
 }
 
@@ -305,7 +311,7 @@ img { display: block; max-width: 100%; }
 
 .carousel-caption {
   margin-top: 0.7rem;
-  font-size: 0.85rem;
+  font-size: var(--fs-sm);
   font-weight: 600;
   color: var(--color-green);
 }
@@ -347,7 +353,7 @@ img { display: block; max-width: 100%; }
   margin-bottom: 1rem;
 }
 
-.footer-text { font-size: 0.92rem; }
+.footer-text { font-size: var(--fs-md); }
 
 .footer-right { display: flex; justify-content: flex-end; }
 
@@ -358,7 +364,7 @@ img { display: block; max-width: 100%; }
   background: var(--color-orange);
   color: var(--color-ink);
   font-weight: 700;
-  font-size: 0.9rem;
+  font-size: var(--fs-sm);
   text-decoration: none;
   padding: 0.7rem 1.5rem;
   border-radius: var(--radius-pill);
@@ -379,14 +385,14 @@ img { display: block; max-width: 100%; }
 .footer-bottom__brand {
   font-family: var(--font-display);
   font-weight: 800;
-  font-size: 1rem;
+  font-size: var(--fs-lg);
   color: var(--color-green);
 }
 
-.footer-bottom__claim { font-size: 0.82rem; color: var(--color-ink-muted); }
+.footer-bottom__claim { font-size: var(--fs-xs); color: var(--color-ink-muted); }
 
 .footer-bottom__legal {
-  font-size: 0.68rem;
+  font-size: var(--fs-xs);
   letter-spacing: 0.06em;
   color: var(--color-ink-muted);
 }
@@ -405,7 +411,7 @@ img { display: block; max-width: 100%; }
 @media (max-width: 640px) {
   .navbar__mobile-tag { display: inline; }
   .navbar__nav { gap: 0.9rem; }
-  .nav-link { font-size: 0.78rem; }
+  .nav-link { font-size: var(--fs-xs); }
   .footer-bottom { flex-direction: column; gap: 0.4rem; }
 }
 
@@ -418,7 +424,7 @@ img { display: block; max-width: 100%; }
 .legal-back {
   display: inline-block;
   margin-bottom: 1.6rem;
-  font-size: 0.85rem;
+  font-size: var(--fs-sm);
   color: var(--color-green);
   text-decoration: none;
 }
@@ -437,10 +443,10 @@ img { display: block; max-width: 100%; }
 .legal-block { margin-bottom: 1.6rem; }
 
 .legal-block__heading {
-  font-size: 1.05rem;
+  font-size: var(--fs-md);
   font-weight: 700;
   color: var(--color-ink);
   margin: 0 0 0.4rem;
 }
 
-.legal-block__line { margin: 0 0 0.3rem; font-size: 0.92rem; color: var(--color-ink-muted); }
+.legal-block__line { margin: 0 0 0.3rem; font-size: var(--fs-md); color: var(--color-ink-muted); }
