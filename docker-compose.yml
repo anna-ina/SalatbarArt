@@ -1,7 +1,4 @@
-# Entwicklungshilfe fuer Windows-Hosts mit blockierter Application-Control-Policy.
-# Alle npm-Kommandos laufen im Container -> Windows blockiert nichts.
-# Die "develop.watch"-Abschnitte synchronisieren Dateien vom Host in den Container,
-# damit HMR/Vite-Aenderungen sofort durchschlagen (statt Neustart bei jeder Aenderung).
+
 services:
   build:
     build: .
@@ -42,7 +39,6 @@ services:
         - action: sync
           path: ./index.html
           target: /app/index.html
-    # Dev-Server im Container; Port 5173 an den Host durchreichen
     ports:
       - "5173:5173"
     command: npm run dev -- --host 0.0.0.0

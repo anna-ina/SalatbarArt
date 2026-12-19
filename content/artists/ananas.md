@@ -1,6 +1,6 @@
 ---
 name: Ananas
-role: Malerei & Mixed Media
+role: Digitale & Öl Illustation
 instagram: '@zweitanas'
 city: Würzbrug
 ---
