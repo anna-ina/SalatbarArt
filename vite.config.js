@@ -17,7 +17,7 @@ export default defineConfig(({ command }) => ({
     },
   },
   // Dev-Server läuft auf '/', Pages Build unter '/salatbarart/'
-  base: command === 'build' ? '/salatbarart/' : '/',
+  base: command === 'build' ? '/salatbarArt/' : '/',
   build: {
     // Klar getrennter Build-Output (vorher public/dist -> jetzt dist)
     outDir: 'dist',
