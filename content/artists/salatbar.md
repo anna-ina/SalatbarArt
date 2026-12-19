@@ -1,8 +1,8 @@
 ---
 name: Salatbar Art
 role: Malerei & Mixed Media
-instagram: '@zweitanas'
-city: Würzbrug
+instagram: '@salatbarArt'
+city: Deutschland
 ---
 Unsere Bewerbung für die IllU27!
 Wir haben uns ein Thema ausgesucht, was für SalatbarArt essinzell wichtig ist:
