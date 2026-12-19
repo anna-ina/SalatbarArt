@@ -1,7 +1,7 @@
 ---
 name: Salatbar Art
 role: Das Kollektiv
-instagram: '@salatbarArt'
+instagram: '@salatbar_art'
 city: Deutschland
 ---
 Unsere Bewerbung für die Illu27!
