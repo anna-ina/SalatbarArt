@@ -1,10 +1,4 @@
-/* ==========================================================================
-   SalatbarArt — Zentrales Stylesheet (abgestimmt auf Figma-Mockups)
-   Schriften: Syne (Display), Inter (Text), JetBrains Mono (Meta)
-   Struktur: Tokens -> Basis -> Geteilte Bausteine -> Sektionen -> Responsive
-   ========================================================================== */
 
-/* 1. Design Tokens */
 :root {
   --color-green: #336540;
   --color-green-dark: #23472d;
@@ -220,8 +214,26 @@ img { display: block; max-width: 100%; }
 
 .profile-grid {
   display: grid;
-  grid-template-columns: 1fr 1.6fr;
+  /* Text schmal, Bild bekommt den gesamten Rest — bei breiten Viewports
+     wird das Bild dadurch bildschirmfuellend gross */
+  grid-template-columns: minmax(14rem, 0.55fr) 1fr;
   align-items: start;
+}
+
+/* Vollbild-Technik fuer Profil-Sektionen: Die Sektion selbst wird breiter
+   gemacht (100vw + zentrierter Offset) und der Inhalt mit Negative-Margin
+   zurueckgeholt. wirkt unabhaengig von .container-Regeln. */
+.profile-section {
+  width: 100vw;
+  max-width: 100%;
+  margin-left: calc(50% - 50vw);
+  padding-inline: max(1.5rem, calc((100vw - 90rem) / 2));
+}
+
+/* Inhalt bleibt in der ueblichen Container-Breite, aber zentriert im
+   breiteren Sektions-Block */
+.profile-section .container {
+  width: min(100% - 3rem, 90rem);
 }
 
 /* Abwechselnde Anordnung: Bild links bei ungeraden Profilen */
@@ -253,9 +265,10 @@ img { display: block; max-width: 100%; }
 .carousel-stage { position: relative; }
 
 .carousel-img {
-  width: 100%;
-  /* Hoehe folgt dem Bild (aspect-ratio via JS), 85vh gegen ueberhohe Portraits */
-  max-height: 85vh;
+  /* Feste Breite, unabhaengig von Grid/Container-Kaskaden.
+     Hoehe folgt dem Bild (aspect-ratio via JS), 92vh als Deckel. */
+  width: min(100%, 90rem);
+  max-height: 92vh;
   object-fit: contain;
   border-radius: 6px;
   background: var(--color-bg);
@@ -404,6 +417,8 @@ img { display: block; max-width: 100%; }
 @media (max-width: 820px) {
   .collective-grid { grid-template-columns: 1fr; gap: 1.2rem; }
   .profile-grid { grid-template-columns: 1fr; }
+  .profile-section { padding-inline: 1.5rem; }
+  .profile-section .container { width: min(100% - 3rem, var(--container)); }
   .footer-grid { grid-template-columns: 1fr; align-items: start; }
   .footer-right { justify-content: flex-start; }
 }
@@ -450,3 +465,178 @@ img { display: block; max-width: 100%; }
 }
 
 .legal-block__line { margin: 0 0 0.3rem; font-size: var(--fs-md); color: var(--color-ink-muted); }
+
+
+.legal-switch { margin-top: 2rem; }
+
+.legal-switch__link {
+  font-size: var(--fs-sm);
+  color: var(--color-green);
+  text-decoration: none;
+}
+
+.legal-switch__link:hover { text-decoration: underline; }
+
+
+/* 11. Lightbox — Bildschirmgroße Werkansicht (Bild links, Text rechts; mobil unten) */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  background: rgba(20, 26, 21, 0.88);
+}
+
+.lightbox__panel {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1.5rem;
+  /* Nutzt den kompletten Viewport — Bild so gross wie moeglich */
+  width: 100%;
+  height: 100%;
+  background: var(--color-bg);
+  border-radius: 10px;
+  padding: 1rem;
+  overflow: auto;
+  position: relative;
+}
+
+.lightbox__close {
+  position: absolute;
+  top: 0.8rem;
+  right: 0.8rem;
+  z-index: 2;
+  width: 2.2rem;
+  height: 2.2rem;
+  border: 0;
+  border-radius: 50%;
+  cursor: pointer;
+  background: rgba(250, 249, 245, 0.9);
+  color: var(--color-ink);
+  font-size: var(--fs-md);
+  transition: background-color .15s ease;
+}
+
+.lightbox__close:hover { background: #ffffff; }
+
+.lightbox__stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+}
+
+.lightbox__img {
+  width: 100%;
+  /* Volle Hoehe des Panels — groesser als jede Karussell-Ansicht */
+  height: 100%;
+  max-height: none;
+  object-fit: contain;
+  border-radius: 6px;
+  background: var(--color-surface);
+}
+
+.lightbox__details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  min-width: 0;
+  overflow-y: auto;
+}
+
+.lightbox__top {
+  display: flex;
+  gap: 0.8rem;
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  letter-spacing: 0.1em;
+  color: var(--color-ink-muted);
+  text-transform: uppercase;
+}
+
+.lightbox__title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: var(--fs-lg);
+  letter-spacing: -0.02em;
+  color: var(--color-green);
+  margin: 0;
+}
+
+.lightbox__artist {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--color-ink);
+  margin: 0;
+}
+
+.lightbox__handle { color: var(--color-green); font-weight: 400; }
+
+.lightbox__desc { font-size: var(--fs-md); color: var(--color-ink-muted); margin: 0; }
+
+.lightbox__specs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+  margin: 0;
+  padding: 0.8rem 0;
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.lightbox__specs dt {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-ink-muted);
+}
+
+.lightbox__specs dd { margin: 0; font-size: var(--fs-sm); font-weight: 600; }
+
+.lightbox__inquire {
+  align-self: flex-start;
+  background: var(--color-orange);
+  color: var(--color-ink);
+  font-weight: 700;
+  font-size: var(--fs-sm);
+  text-decoration: none;
+  padding: 0.6rem 1.3rem;
+  border-radius: var(--radius-pill);
+  transition: background-color .2s ease;
+}
+
+.lightbox__inquire:hover { background: var(--color-orange-dark); }
+
+.lightbox__nav { display: flex; gap: 0.5rem; margin-top: auto; }
+
+.lightbox__nav .nav-arrow {
+  width: 2.2rem;
+  height: 2.2rem;
+  border: 0;
+  border-radius: 50%;
+  cursor: pointer;
+  background: rgba(20, 26, 21, 0.08);
+  color: var(--color-ink);
+  transition: background-color .15s ease;
+}
+
+.lightbox__nav .nav-arrow:hover:not(:disabled) { background: rgba(20, 26, 21, 0.18); }
+.lightbox__nav .nav-arrow:disabled { opacity: 0.35; cursor: default; }
+
+/* Einblenden */
+.lightbox-enter-active, .lightbox-leave-active { transition: opacity .2s ease; }
+.lightbox-enter-from, .lightbox-leave-to { opacity: 0; }
+
+/* Mobil: Text unter dem Bild */
+@media (max-width: 820px) {
+  .lightbox { padding: 0.8rem; }
+  .lightbox__panel { grid-template-columns: 1fr; max-height: 92vh; }
+  .lightbox__img { max-height: 45vh; }
+}
+
+/* Klickbares Karussell-Bild */
+.carousel-img { cursor: zoom-in; }

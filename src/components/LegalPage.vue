@@ -1,12 +1,6 @@
 <script setup>
 import { IMPRESSUM, DATENSCHUTZ } from '@/data/legal';
-/**
- * Rechtstexte (Impressum / Datenschutz) als statische Seite.
- * Die Inhalte sind fest im Component-Code, da sie sich nur bei
- * Aenderungen der Kollektiv-Daten andern — keine Markdown-Datei noetig.
- */
 const props = defineProps({
-  // 'impressum' oder 'datenschutz'
   page: {
     type: String,
     required: true,
@@ -27,6 +21,16 @@ const content = props.page === 'datenschutz' ? DATENSCHUTZ : IMPRESSUM;
         <h2 class="legal-block__heading">{{ block.heading }}</h2>
         <p v-for="(line, i) in block.lines" :key="i" class="legal-block__line">{{ line }}</p>
       </div>
+
+
+      <nav class="legal-switch" aria-label="Weitere Rechtstexte">
+        <a v-if="page === 'impressum'" href="#/datenschutz" class="legal-switch__link">
+          Zum Datenschutz →
+        </a>
+        <a v-else href="#/impressum" class="legal-switch__link">
+          Zum Impressum →
+        </a>
+      </nav>
     </div>
   </section>
 </template>

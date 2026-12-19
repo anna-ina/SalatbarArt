@@ -1,5 +1,6 @@
 <script setup>
 import { computed, onMounted, onUnmounted, ref, watch } from 'vue';
+import ArtworkLightbox from '@/components/ArtworkLightbox.vue';
 
 const props = defineProps({
   artist: {
@@ -10,7 +11,6 @@ const props = defineProps({
     type: Boolean,
     default: false,
   },
-  // Maximal 5 Bilder pro Kuenstler (aus App.vue vorbereitet)
   images: {
     type: Array,
     default: () => [],
@@ -19,14 +19,12 @@ const props = defineProps({
     type: Boolean,
     default: false,
   },
-  // 0-basiert: 0 -> "02 / KUESTLERPROFIL", 1 -> "03 / ..."
   index: {
     type: Number,
     default: 0,
   },
 });
 
-// Seitenverhaeltnis des aktuellen Bildes (fuer die Karussell-Groesse)
 const imageRatio = ref(4 / 3);
 
 function onImageLoad(event) {
@@ -41,6 +39,12 @@ const activeImageIndex = ref(0);
 const hasMultiple = computed(() => props.images.length > 1);
 const isTransitioning = ref(false);
 
+const lightboxArtwork = ref(null);
+
+function openLightbox() {
+  lightboxArtwork.value = props.images[activeImageIndex.value];
+}
+
 function showPrev() {
   if (activeImageIndex.value > 0) {
     activeImageIndex.value -= 1;
@@ -53,7 +57,6 @@ function showNext() {
   }
 }
 
-// Tastatur-Bedienung: Pfeiltasten blattern das Karussell (a11y, wie bei der Lightbox)
 function handleKeydown(event) {
   if (event.key === 'ArrowLeft') {
     showPrev();
@@ -84,7 +87,7 @@ watch(activeImageIndex, () => {
 
       <div class="profile-grid" :class="{ 'profile-grid--image-first': imageFirst }">
         <div class="profile-text">
-          <h2 class="profile-heading">Über {{ artist.name }}</h2>
+          <h2 class="profile-heading">{{ artist.name }}</h2>
           <p v-if="artist.bio" class="profile-bio">{{ artist.bio }}</p>
           <p class="profile-meta">
             <span v-if="artist.city">{{ artist.city }}</span>
@@ -100,7 +103,6 @@ watch(activeImageIndex, () => {
           </p>
         </div>
 
-        <!-- Karussell: bis zu 5 Bilder, Pfeil-Navigation + Punkt-Indikatoren -->
         <div v-if="images.length" class="profile-carousel">
           <div class="carousel-stage">
             <img
@@ -108,6 +110,7 @@ watch(activeImageIndex, () => {
               :alt="`${images[activeImageIndex].title} — ${artist.name}`"
               :style="{ aspectRatio: imageRatio }" @load="onImageLoad"
               class="carousel-img"
+              @click="openLightbox"
             >
 
             <button
@@ -147,15 +150,19 @@ watch(activeImageIndex, () => {
               @click="activeImageIndex = dotIndex"
             />
           </div>
-
-          <p class="carousel-caption">
-            {{ images[activeImageIndex].title }}
-            <span class="carousel-caption__muted">· Beispielillustration</span>
-          </p>
         </div>
 
         <p v-else class="profile-empty">Noch keine Werke hinterlegt.</p>
       </div>
     </div>
+
+    <ArtworkLightbox
+      :artwork="lightboxArtwork"
+      :has-prev="activeImageIndex > 0"
+      :has-next="activeImageIndex < images.length - 1"
+      @close="lightboxArtwork = null"
+      @prev="showPrev"
+      @next="showNext"
+    />
   </section>
 </template>

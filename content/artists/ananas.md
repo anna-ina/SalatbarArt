@@ -4,4 +4,7 @@ role: Malerei & Mixed Media
 instagram: '@zweitanas'
 city: Würzbrug
 ---
-Arbeitet großformatig mit Rohleinen, Acryl-Impasto und erdigen Kontrasten. Fokus auf Bewegung, Licht und organische Reduktion.
+Ananas ist der Name, mitdem mich mitterlweile die meisten ansprechen.
+Ich arbeite gerne mit allerlei Medien solange ich mit ihnen flächig was machen kann.
+Von feinen Linien und filigranen Schraffuren halte ich eher abstand!
+Meine Illusationen beinhalten Landschaften, Charaktere und Kreaturen mit einen Touch des Fantastischen.

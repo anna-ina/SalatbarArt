@@ -1,9 +1,4 @@
 import { onMounted, onUnmounted } from 'vue';
-
-/**
- * Beobachtet alle Elemente mit der Klasse `.reveal` und blendet sie
- * beim Scrollen performant via IntersectionObserver ein.
- */
 export function useScrollReveal() {
   let observer = null;
 

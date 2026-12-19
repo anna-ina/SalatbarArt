@@ -8,3 +8,4 @@ year: 2026
 image: /uploads/artworks/Schwan.jpg
 order: 40
 ---
+Studie von einen Fotos

@@ -1,11 +1,3 @@
-/**
- * Rechtstext-Daten fuer Impressum und Datenschutz.
- *
- * >>> HIER DEINE WERTE EINTRAGEN <<<
- * Alle Platzhalter in eckigen Klammern [....] ersetzen.
- * Diese Datei ist oeffentlich (GitHub Pages) — keine Passwoerter/Secrets hier ablegen!
- */
-
 export const IMPRESSUM = {
   title: 'Impressum',
   blocks: [

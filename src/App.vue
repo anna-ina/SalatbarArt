@@ -9,16 +9,12 @@ import LegalPage from '@/components/LegalPage.vue';
 import { usePortfolioContent } from '@/composables/usePortfolioContent';
 import { useScrollReveal } from '@/composables/useScrollReveal';
 import { useHashRoute } from '@/composables/useHashRoute';
-
-// Statische Content-Quelle (Markdown aus /content/), ersetzt das fruehere PHP-API-Composable.
 const { artworks, artists, error: contentError } = usePortfolioContent();
 
 useScrollReveal();
 
-// Mini-Hash-Router: '#/impressum' und '#/datenschutz' zeigen die Rechtstexte.
 const { route } = useHashRoute();
 
-// Pro Kuenstler-Profil: bis zu 5 Bilder des Kuenstlers (Mockup: 02/03 Kuenstlerprofil).
 const MAX_CAROUSEL_IMAGES = 5;
 
 const artistProfiles = computed(() =>
@@ -36,17 +32,13 @@ const artistProfiles = computed(() =>
     <NavBar />
 
     <main>
-      <!-- Rechtstexte: bei #/impressum oder #/datenschutz statt der Startseite -->
       <LegalPage v-if="route === 'impressum' || route === 'datenschutz'" :page="route" />
 
       <template v-else>
-      <!-- 01 / DAS KOLLEKTIV -->
       <CollectiveSection :artists="artists" />
 
-      <!-- Welle: Gruen (Kollektiv) -> Creme (erstes Profil, dunkel) -->
       <WaveTransition from="#336540" to="#e9dfb9" />
 
-      <!-- Content-Fehler sichtbar machen statt still zu scheitern -->
       <p v-if="contentError" class="content-error" role="alert">
         Inhalt konnte nicht geladen werden: {{ contentError }}
       </p>
@@ -68,7 +60,6 @@ const artistProfiles = computed(() =>
       </template>
     </main>
 
-    <!-- 04 / KONTAKT (gruener Block mit Wellen oben/unten) -->
     <SiteFooter />
   </div>
 </template>

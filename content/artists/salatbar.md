@@ -4,4 +4,7 @@ role: Malerei & Mixed Media
 instagram: '@zweitanas'
 city: Würzbrug
 ---
-Arbeitet großformatig mit Rohleinen, Acryl-Impasto und erdigen Kontrasten. Fokus auf Bewegung, Licht und organische Reduktion.
+Unsere Bewerbung für die IllU27!
+Wir haben uns ein Thema ausgesucht, was für SalatbarArt essinzell wichtig ist:
+Wie bleibt man in Kontakt, wenn man über 300km entfernt von einander lebt?
+In diesen 5 Illustationen zeigen wir unsere Wege, Werkzeuge und Art-und Weisen wir wir das schaffen.

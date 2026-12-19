@@ -8,3 +8,4 @@ year: 2026
 image: /uploads/artworks/Rotbucht.jpg
 order: 40
 ---
+Eine Illustation aus meiner Diplomarbeit. Ein See, der durch Kristalle unterhalb der Wasseroberfläche eine unnatürliche Färbung erhält.

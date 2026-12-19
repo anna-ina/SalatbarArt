@@ -5,7 +5,6 @@ export function useHashRoute() {
 
   function onHashChange() {
     route.value = window.location.hash.replace(/^#\/?/, '') || 'home';
-    // Beim Seitenwechsel zum Seitenanfang springen
     window.scrollTo({ top: 0 });
   }
 

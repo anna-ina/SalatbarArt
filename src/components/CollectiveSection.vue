@@ -10,17 +10,15 @@ defineProps({
 <template>
   <section id="kollektiv" class="collective-section">
     <div class="container">
-      <span class="section-kicker section-kicker--light">01 / DAS KOLLEKTIV</span>
-
       <div class="collective-grid">
         <h2 class="collective-heading">
           Was ist<br>
           <span class="collective-heading__accent">SalatbarArt?</span>
         </h2>
         <p class="collective-intro">
-          SalatbarArt ist ein Kollektiv aus zwei Illustrationskünstlern.
-          Wir arbeiten eigenständig und miteinander – verbunden durch die
-          Freude an Farbe, Form und neuen Ideen.
+        Getroffen haben wir uns in unserer Zeit an der Ruhrakademie.
+        Schnell angefreundet und gemerkt, dass unsere Style so gar nicht zusammen passen haben wir es uns zur Aufgabe gemacht, einen Weg zu finden.
+        Und diesen Weg gehen wir gemeinsam als SalatbarArt!
         </p>
       </div>
 

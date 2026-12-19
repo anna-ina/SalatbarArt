@@ -8,3 +8,4 @@ year: 2026
 image: /uploads/artworks/Nala.jpg
 order: 40
 ---
+Basierend auf einen Bild des Hundes meines ehemaligen Ausbilders.

@@ -16,8 +16,7 @@ const props = defineProps({
   },
 });
 
-// 'edit'/'delete' entfallen: Content-Pflege laeuft ueber den GitHub-Web-Editor.
-const emit = defineEmits(['close', 'prev', 'next', 'filter-artist']);
+const emit = defineEmits(['close', 'prev', 'next']);
 
 function handleKeydown(event) {
   if (!props.artwork) {
@@ -86,16 +85,12 @@ onUnmounted(() => {
 
             <h2 class="lightbox__title">{{ artwork.title }}</h2>
 
-            <button
-              type="button"
-              class="lightbox__artist"
-              @click="emit('filter-artist', artwork.artist)"
-            >
+            <p class="lightbox__artist">
               {{ artwork.artist.name }}
               <span v-if="artwork.artist.instagram" class="lightbox__handle">
                 {{ artwork.artist.instagram }}
               </span>
-            </button>
+            </p>
 
             <p class="lightbox__desc">{{ artwork.description }}</p>
 
@@ -104,20 +99,7 @@ onUnmounted(() => {
                 <dt>Technik</dt>
                 <dd>{{ artwork.medium }}</dd>
               </div>
-              <div v-if="artwork.dimensions">
-                <dt>Format / Edition</dt>
-                <dd>{{ artwork.dimensions }}</dd>
-              </div>
             </dl>
-
-            <div class="lightbox__actions">
-              <a
-                :href="`mailto:hallo@salatbar.art?subject=Anfrage%20zu%20${encodeURIComponent(artwork.title)}`"
-                class="lightbox__inquire"
-              >
-                Werk anfragen
-              </a>
-            </div>
 
             <div class="lightbox__footer">
               <div class="lightbox__nav">

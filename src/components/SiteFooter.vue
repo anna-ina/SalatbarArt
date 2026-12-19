@@ -1,7 +1,5 @@
 <template>
   <footer id="kontakt" class="site-footer">
-    <!-- Wrapper: Hintergrund ist die Cremefarbe der Seite ->
-         die obere Welle wird dadurch durchsichtig (Creme sichtbar). -->
     <div class="wave" aria-hidden="true">
       <svg viewBox="0 0 1440 90" preserveAspectRatio="none" focusable="false">
         <path
@@ -11,7 +9,6 @@
       </svg>
     </div>
 
-    <!-- Gruener Kontakt-Block (eigene Hintergrundflaeche) -->
     <div class="footer-block">
       <div class="container footer-inner">
         <span class="section-kicker section-kicker--light">04 / KONTAKT</span>
@@ -35,7 +32,6 @@
         </div>
       </div>
 
-      <!-- Welle: Uebergang Gruen -> Cremefarbe (Creme fuellt von unten) -->
       <div class="wave" aria-hidden="true">
        <svg viewBox="0 0 1440 90" preserveAspectRatio="none" focusable="false">
           <path
