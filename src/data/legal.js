@@ -14,7 +14,7 @@ export const IMPRESSUM = {
     {
       heading: 'Kontakt',
       lines: [
-        'E-Mail: [DEINE-EMAIL@BEISPIEL.DE]',
+        'E-Mail: salatbarart@gmail.com',
         'Tel.: 49 176 53213779',
       ],
     },

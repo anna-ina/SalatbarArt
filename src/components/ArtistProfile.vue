@@ -83,8 +83,6 @@ watch(activeImageIndex, () => {
 <template>
   <section class="profile-section" :class="{ 'profile-section--dark': dark }">
     <div class="container">
-      <span class="section-kicker">{{ String(index + 2).padStart(2, '0') }} / KÜNSTLERPROFIL</span>
-
       <div class="profile-grid" :class="{ 'profile-grid--image-first': imageFirst }">
         <div class="profile-text">
           <h2 class="profile-heading">{{ artist.name }}</h2>

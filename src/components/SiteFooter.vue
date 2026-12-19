@@ -11,8 +11,6 @@
 
     <div class="footer-block">
       <div class="container footer-inner">
-        <span class="section-kicker section-kicker--light">04 / KONTAKT</span>
-
         <div class="footer-grid">
           <div>
             <h2 class="footer-heading">
@@ -20,12 +18,12 @@
                <span class="collective-heading__accent">Frisches</span> machen
             </h2>
             <p class="footer-text">
-              Du hast eine Idee oder ein Projekt? Wir freuen uns, von dir zu hören.
+              Du hast eine Idee? Wir freuen uns, von dir zu hören.
             </p>
           </div>
 
           <div class="footer-right">
-            <a href="mailto:hallo@salatbar.art" class="footer-cta">
+            <a href="mailto:salatbarart@gmail.com" class="footer-cta">
               Sag Hallo <span aria-hidden="true">↗</span>
             </a>
           </div>

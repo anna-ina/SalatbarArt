@@ -1,6 +1,6 @@
 ---
 name: Salatbar Art
-role: Malerei & Mixed Media
+role: Das Kollektiv
 instagram: '@salatbarArt'
 city: Deutschland
 ---

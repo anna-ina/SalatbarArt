@@ -1,5 +1,7 @@
 <script setup>
+import { computed } from 'vue';
 import { IMPRESSUM, DATENSCHUTZ } from '@/data/legal';
+
 const props = defineProps({
   page: {
     type: String,
@@ -7,7 +9,9 @@ const props = defineProps({
   },
 });
 
-const content = props.page === 'datenschutz' ? DATENSCHUTZ : IMPRESSUM;
+const content = computed(() =>
+  props.page === 'datenschutz' ? DATENSCHUTZ : IMPRESSUM,
+  );
 </script>
 
 <template>
