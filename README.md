@@ -45,7 +45,7 @@ src/
     CollectiveSection.vue   ← „Was ist SalatbarArt?" (grüner Block)
     ArtistProfile.vue       ← Künstlerprofil + Karussell (max. 5 Bilder)
     WaveTransition.vue      ← weicher Farbübergang zwischen Sektionen
-    Footer.vue          ← Kontakt-Block + Fusszeile
+    SiteFooter.vue          ← Kontakt-Block + Fusszeile
     LegalPage.vue           ← Impressum / Datenschutz
     ArtworkLightbox.vue     ← Bildschirmgroße Werkansicht (Klick auf Bild)
   composables/
