@@ -1,6 +1,6 @@
 ---
 name: Ananas
-role: Digitale & Öl Illustation
+role: Die fürs grobe
 instagram: '@zweitanas'
 city: Würzbrug
 ---

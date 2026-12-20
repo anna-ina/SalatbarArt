@@ -1,5 +1,5 @@
 <template>
-  <footer id="kontakt" class="site-footer">
+  <footer id="kontakt" class="footer">
     <div class="wave" aria-hidden="true">
       <svg viewBox="0 0 1440 90" preserveAspectRatio="none" focusable="false">
         <path

@@ -1,6 +1,5 @@
 <script setup>
 const navItems = [
-  { label: 'Unsere Werke', href: '#werke' },
   { label: 'Über uns', href: '#ueber-uns' },
   { label: 'Kontakt', href: '#kontakt', externalArrow: true },
 ];

@@ -3,7 +3,7 @@ import { computed } from 'vue';
 import NavBar from '@/components/NavBar.vue';
 import CollectiveSection from '@/components/CollectiveSection.vue';
 import ArtistProfile from '@/components/ArtistProfile.vue';
-import SiteFooter from '@/components/SiteFooter.vue';
+import Footer from '@/components/Footer.vue';
 import WaveTransition from '@/components/WaveTransition.vue';
 import LegalPage from '@/components/LegalPage.vue';
 import { usePortfolioContent } from '@/composables/usePortfolioContent';
@@ -15,7 +15,7 @@ useScrollReveal();
 
 const { route } = useHashRoute();
 
-const MAX_CAROUSEL_IMAGES = 5;
+const MAX_CAROUSEL_IMAGES = 10;
 
 const artistProfiles = computed(() =>
   artists.value.map((artist) => ({
@@ -60,6 +60,6 @@ const artistProfiles = computed(() =>
       </template>
     </main>
 
-    <SiteFooter />
+    <Footer />
   </div>
 </template>

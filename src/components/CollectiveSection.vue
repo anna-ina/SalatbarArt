@@ -17,7 +17,7 @@ defineProps({
         </h2>
         <p class="collective-intro">
           Wir haben uns in unserer Zeit an der Ruhrakademie getroffen.
-          Schnell angefreundet und gemerkt, dass unser Style so gar nicht zusammenpasst — also haben wir uns zur Aufgabe gemacht, einen Weg zu finden.
+          Schnell angefreundet und gemerkt, dass unser Style so gar nicht zusammenpasst — also haben wir es uns zur Aufgabe gemacht, einen Weg zu finden.
           Und diesen Weg gehen wir gemeinsam als SalatbarArt!
         </p>
       </div>
