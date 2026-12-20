@@ -74,7 +74,7 @@ export const DATENSCHUTZ = {
     },
     {
       heading: '5. Kontakt',
-      lines: ['Bei Fragen zum Datenschutz: [DEINE-EMAIL@BEISPIEL.DE]'],
+      lines: ['Bei Fragen zum Datenschutz: salatbarart@gmail.com'],
     },
   ],
 };
