@@ -1,5 +1,5 @@
 <template>
-  <footer id="kontakt" class="footer">
+  <footer id="kontakt" class="site-footer">
     <div class="wave" aria-hidden="true">
       <svg viewBox="0 0 1440 90" preserveAspectRatio="none" focusable="false">
         <path
@@ -11,11 +11,13 @@
 
     <div class="footer-block">
       <div class="container footer-inner">
+        <span class="section-kicker section-kicker--light">04 / KONTAKT</span>
+
         <div class="footer-grid">
           <div>
             <h2 class="footer-heading">
               Lass uns etwas<br>
-               <span class="collective-heading__accent">Frisches</span> machen
+              <span class="collective-heading__accent">Frisches</span> machen
             </h2>
             <p class="footer-text">
               Du hast eine Idee? Wir freuen uns, von dir zu hören.
@@ -31,7 +33,7 @@
       </div>
 
       <div class="wave" aria-hidden="true">
-       <svg viewBox="0 0 1440 90" preserveAspectRatio="none" focusable="false">
+        <svg viewBox="0 0 1440 90" preserveAspectRatio="none" focusable="false">
           <path
             d="M0,35 C240,65 480,15 720,45 C960,75 1200,25 1440,55 L1440,90 L0,90 Z"
             fill="var(--color-bg)"

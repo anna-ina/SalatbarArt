@@ -104,10 +104,11 @@ watch(activeImageIndex, () => {
         <div v-if="images.length" class="profile-carousel">
           <div class="carousel-stage">
             <img
+              class="carousel-img"
               :src="images[activeImageIndex].imagePath"
               :alt="`${images[activeImageIndex].title} — ${artist.name}`"
-              :style="{ aspectRatio: imageRatio }" @load="onImageLoad"
-              class="carousel-img"
+              :style="{ aspectRatio: imageRatio }"
+              @load="onImageLoad"
               @click="openLightbox"
             >
 
